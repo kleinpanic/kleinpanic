@@ -34,13 +34,17 @@ jobs:
             dist/snake.svg?palette=github-light&color_snake=#EA24F7
             dist/snake-dark.svg?palette=github-dark&color_snake=#EA24F7
 
-      # Plain git push instead of a third-party pages action.
+      # Plain git push instead of a third-party pages action. dist/ is
+      # root-owned (the action runs in Docker), so publish from a copy.
       - name: Publish to the output branch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          cd dist
+          out="$RUNNER_TEMP/snake-output"
+          mkdir -p "$out"
+          cp dist/snake.svg dist/snake-dark.svg "$out/"
+          cd "$out"
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
