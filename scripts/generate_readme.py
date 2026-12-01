@@ -198,11 +198,12 @@ def sec_stats(user_json, repos):
     return f"<pre>\n{top}\n{mid}\n{bot}\n</pre>"
 
 
-def sec_featured(profile, repos):
+def _repo_table(profile, repos, names, label):
+    """Curated repo table (Repo | About | Lang | ★) in the order given."""
     by_name = {r["name"]: r for r in repos}
     rows = ["| Repo | About | Lang | ★ |", "| --- | --- | --- | --- |"]
     missing = []
-    for name in profile["github"].get("featured", []):
+    for name in names:
         repo = by_name.get(name)
         if repo is None:
             missing.append(name)
@@ -216,10 +217,25 @@ def sec_featured(profile, repos):
         )
     if missing:
         print(
-            f"warning: featured repos not found on GitHub: {', '.join(missing)}",
+            f"warning: {label} repos not found on GitHub: {', '.join(missing)}",
             file=sys.stderr,
         )
     return "\n".join(rows)
+
+
+def sec_featured(profile, repos):
+    return _repo_table(profile, repos, profile["github"].get("featured", []), "featured")
+
+
+def sec_hardware(profile, repos):
+    """Hardware & firmware table (heading included), or "" when none configured."""
+    names = (profile.get("github") or {}).get("hardware") or []
+    if not names:
+        return ""
+    table = _repo_table(profile, repos, names, "hardware")
+    if table.count("\n") < 2:  # header rows only: every repo was missing
+        return ""
+    return f"{DIVIDER}\n\n## Hardware & Firmware\n\n{table}"
 
 
 def sec_recent(profile, repos):
@@ -442,6 +458,7 @@ def build_sections(profile, fetcher, today):
         "LINKS": sec_links(profile),
         "STATS": sec_stats(user_json, repos),
         "FEATURED": sec_featured(profile, repos),
+        "HARDWARE": sec_hardware(profile, repos),
         "RECENT": sec_recent(profile, repos),
         "LANGUAGES": sec_languages(repos),
         "HUGGINGFACE": hf_section,

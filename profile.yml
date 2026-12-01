@@ -6,19 +6,33 @@
 github:
   user: kleinpanic
 
-  # Six curated featured repos. Order = display order.
+  # Curated featured repos. Order = display order.
   featured:
     - fblogin
     - toralizer
+    - obd-dashboard
+    - memory-spark
+    - datahall
+    - xcode-mcp-suite
     - GSD-OC
     - lumos
-    - memory-spark
-    - ghost-pipeline
+
+  # "Hardware & Firmware" table: things that run on boards, printers and
+  # power gear. Same live data as featured. Empty list = section hidden.
+  hardware:
+    - NMMiner-ESP32-Series
+    - Monoprice-MP10-V72-Y-Boundary-Firmware-Patch
+    - Ai-Pi-Cam
+    - alarm-pi
+    - ups-orchestrator
 
   # Per-repo description overrides. Some repos have no GitHub description
   # at all; without an override their table row would render a "—" placeholder.
   descriptions:
     ghost-pipeline: "iMessage drafting agent — drafts replies in Klein's voice, sends only after an owner approval"
+    NMMiner-ESP32-Series: "PanicMiner: touchscreen firmware for the ESP32 Cheap Yellow Display miner, plus recovery tools"
+    Monoprice-MP10-V72-Y-Boundary-Firmware-Patch: "Patched v72 firmware that keeps the MP10's bed from slamming past its Y limit in calibration"
+    Ai-Pi-Cam: "Pi 4 + camera as an offline AI camera: TFLite detection, live MJPEG stream, no cloud"
 
   # "Recently Active" table settings.
   recent_count: 5
@@ -61,6 +75,22 @@ pypi:
 # a <details> block with a one-line description and a code snippet.
 # Order = display order. Empty list = section hidden.
 highlights:
+  - name: obdc
+    description: car computer for any OBD-II vehicle (CLI + live web dashboard)
+    lang: bash
+    code: |
+      $ obdc server start     # mobile-first dashboard on :9000, 4 Hz WebSocket push
+      $ obdc get RPM          # read a single sensor
+      $ obdc dtc              # diagnostic trouble codes
+      $ obdc db export --csv  # every logged drive, fully offline
+  - name: alarm
+    description: headless Raspberry Pi alarm clock you can snooze from your phone
+    lang: bash
+    code: |
+      $ alarm add --label "Gym" --time 06:30 --days mon,wed,fri --irritable
+      $ alarm next
+      $ alarm snooze --minutes 10   # or tap snooze on the LAN web UI
+      $ alarm skip 1 tomorrow
   - name: toralizer
     description: transparent Tor proxy for any program
     lang: bash
@@ -114,9 +144,10 @@ highlights:
 # Current focus — renders as a "Currently" section above Things I've built.
 # Empty list = section hidden.
 now:
-  - "Memory-spark 15-stage RAG pipeline on DGX Spark"
-  - "GSD-OC lifecycle orchestration"
-  - "Kleinpanic profile README generator (this repo)"
+  - "PanicMiner: custom touchscreen firmware for an ESP32 CYD miner"
+  - "datahall: an interactive museum of database internals"
+  - "fdm-material-atlas: a 3D-printing material selector and reference"
+  - "memory-spark: 15-stage RAG pipeline on the DGX Spark"
 
 # Links row badges (shields.io, flat-square). Add/remove entries freely;
 # unknown handles should stay commented out, not guessed.

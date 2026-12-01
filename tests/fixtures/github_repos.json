@@ -547,5 +547,23 @@
     "language": "C",
     "pushed_at": "2024-10-16T17:06:43Z",
     "fork": false
+  },
+  {
+    "name": "NMMiner-ESP32-Series",
+    "html_url": "https://github.com/kleinpanic/NMMiner-ESP32-Series",
+    "description": "PanicMiner firmware fork for ESP32 CYD: touchscreen mining UI, verified recovery tools, hardware tests, and NMMiner reverse-engineering notes.",
+    "stargazers_count": 0,
+    "language": "C",
+    "pushed_at": "2026-11-26T23:10:40Z",
+    "fork": false
+  },
+  {
+    "name": "fdm-material-atlas",
+    "html_url": "https://github.com/kleinpanic/fdm-material-atlas",
+    "description": "Interactive FDM/FFF material selector and technical reference atlas",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T04:13:19Z",
+    "fork": false
   }
 ]

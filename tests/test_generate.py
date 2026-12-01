@@ -37,6 +37,7 @@ class GenerateReadmeTest(unittest.TestCase):
                 "LINKS": g.sec_links(cls.profile),
                 "STATS": g.sec_stats(cls.user, cls.repos),
                 "FEATURED": g.sec_featured(cls.profile, cls.repos),
+                "HARDWARE": g.sec_hardware(cls.profile, cls.repos),
                 "RECENT": g.sec_recent(cls.profile, cls.repos),
                 "LANGUAGES": g.sec_languages(cls.repos),
                 "HUGGINGFACE": g.sec_hf(cls.profile, cls.models, cls.datasets),
@@ -54,6 +55,21 @@ class GenerateReadmeTest(unittest.TestCase):
     def test_all_featured_repos_render(self):
         for name in self.profile["github"]["featured"]:
             self.assertIn(f"](https://github.com/kleinpanic/{name})", self.output)
+
+    def test_all_hardware_repos_render(self):
+        section = g.sec_hardware(self.profile, self.repos)
+        self.assertIn("## Hardware & Firmware", section)
+        for name in self.profile["github"]["hardware"]:
+            self.assertIn(f"](https://github.com/kleinpanic/{name})", section)
+
+    def test_hardware_hidden_when_unconfigured(self):
+        profile = {"github": {"user": "kleinpanic", "hardware": []}}
+        self.assertEqual(g.sec_hardware(profile, self.repos), "")
+
+    def test_hardware_hidden_when_all_repos_missing(self):
+        profile = {"github": {"user": "kleinpanic", "hardware": ["no-such-repo"]}}
+        with redirect_stderr(io.StringIO()):
+            self.assertEqual(g.sec_hardware(profile, self.repos), "")
 
     def test_recent_table_row_count(self):
         section = g.sec_recent(self.profile, self.repos)
@@ -139,8 +155,8 @@ class GenerateReadmeTest(unittest.TestCase):
     def test_now_renders_when_items(self):
         section = g.sec_now(self.profile)
         self.assertIn("## Currently", section)
-        self.assertIn("Memory-spark", section)
-        self.assertIn("GSD-OC", section)
+        for item in self.profile["now"]:
+            self.assertIn(f"- {item}", section)
 
     def test_now_hidden_when_empty(self):
         bare = dict(self.profile)

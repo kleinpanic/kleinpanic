@@ -22,7 +22,7 @@
  |_|\_\_\___|_|_||_|_| \__,_|_||_|_\__|
 </pre>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=100&multiline=true&width=700&height=100&color=EA24F7&lines=Linux+%7C+Debian+%7C+Arch+%7C+Neovim+%7C+DWM;C+%7C+Python+%7C+TypeScript+%7C+Rust+%7C+Bash;Systems+%C2%B7+Networking+%C2%B7+Terminal+Tools;DRM+Hater+%C2%B7+Privacy-First+%C2%B7+Self-Hosted" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=100&multiline=true&width=700&height=125&color=EA24F7&lines=Linux+%7C+Debian+%7C+Arch+%7C+Neovim+%7C+DWM;C+%7C+Python+%7C+TypeScript+%7C+Rust+%7C+Bash;Systems+%C2%B7+Networking+%C2%B7+Terminal+Tools;Homelab+%C2%B7+PowerEdge+R630+%C2%B7+DGX+Spark+%C2%B7+WireGuard;DRM+Hater+%C2%B7+Privacy-First+%C2%B7+Self-Hosted" />
 
 {{LINKS}}
 
@@ -60,6 +60,37 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+## Homelab
+
+Everything I run, I run myself. One rack server behind a hardened edge, plus an AI box and a few Pis.
+
+```
+                 ┌───────────────────────────────┐        
+ internet ─────> │  edge VPS  ·  Debian 13       │        
+                 │  HAProxy  ·  CrowdSec  ·  TLS │        
+                 └───────────────┬───────────────┘        
+                                 │  WireGuard             
+                 ┌───────────────┴───────────────┐        
+                 │  PowerEdge R630  ·  Arch      │        
+                 │  Gitea · Jellyfin · Minecraft │        
+                 │  notes wiki · Netdata         │        
+                 └───────┬───────────────┬───────┘        
+                         │               │                
+        ┌────────────────┴───┐   ┌───────┴───────────────┐
+        │  DGX Spark         │   │  Raspberry Pi 5 / 4   │
+        │  local LLMs · RAG  │   │  alarm-pi · Ai-Pi-Cam │
+        └────────────────────┘   └───────────────────────┘
+        power: 2× CyberPower UPS on NUT → ups-orchestrator
+```
+
+<p align="center">
+  <a href="https://kleinpanic.com"><img src="https://img.shields.io/badge/web-kleinpanic.com-EA24F7?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://git.kleinpanic.com"><img src="https://img.shields.io/badge/git-git.kleinpanic.com-609926?style=for-the-badge&logo=gitea&logoColor=white" /></a>
+</p>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 ## [kleinpanic.com](https://kleinpanic.com)
 
 The site is `w3m`, `lynx`, and `curl` compliant.
@@ -74,11 +105,11 @@ curl https://kleinpanic.com/ip     # check your public IP
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,py,bash,ts,js,java,rust,arduino&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,py,bash,ts,js,swift,java,rust,arduino&perline=9&theme=dark" />
   <br/>
   <img src="https://skillicons.dev/icons?i=linux,debian,arch,neovim,git,docker,nginx,githubactions,raspberrypi&perline=9&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,github,cmake&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,fastapi,flask,tailwind,astro,github,cmake&perline=8&theme=dark" />
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -88,6 +119,8 @@ curl https://kleinpanic.com/ip     # check your public IP
 {{FEATURED}}
 
 Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpanic?tab=repositories) · retired work: [Archived](https://github.com/kleinpanic/Archived)
+
+{{HARDWARE}}
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -117,14 +150,13 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-## Self-Hosted
-
-Everything I run, I run myself. Public endpoints:
+## Contributions
 
 <p align="center">
-  <a href="https://kleinpanic.com"><img src="https://img.shields.io/badge/web-kleinpanic.com-EA24F7?style=for-the-badge&logo=firefox&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://git.kleinpanic.com"><img src="https://img.shields.io/badge/git-git.kleinpanic.com-609926?style=for-the-badge&logo=gitea&logoColor=white" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kleinpanic/kleinpanic/output/snake-dark.svg" />
+    <img alt="kleinpanic contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/kleinpanic/kleinpanic/output/snake.svg" />
+  </picture>
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
