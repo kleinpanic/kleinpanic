@@ -22,7 +22,7 @@
  |_|\_\_\___|_|_||_|_| \__,_|_||_|_\__|
 </pre>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=100&multiline=true&width=700&height=100&color=EA24F7&lines=Linux+%7C+Debian+%7C+Arch+%7C+Neovim+%7C+DWM;C+%7C+Python+%7C+TypeScript+%7C+Rust+%7C+Bash;Systems+%C2%B7+Networking+%C2%B7+Terminal+Tools;DRM+Hater+%C2%B7+Privacy-First+%C2%B7+Self-Hosted" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2000&pause=100&multiline=true&width=700&height=125&color=EA24F7&lines=Linux+%7C+Debian+%7C+Arch+%7C+Neovim+%7C+DWM;C+%7C+Python+%7C+TypeScript+%7C+Rust+%7C+Bash;Systems+%C2%B7+Networking+%C2%B7+Terminal+Tools;Homelab+%C2%B7+PowerEdge+R630+%C2%B7+DGX+Spark+%C2%B7+WireGuard;DRM+Hater+%C2%B7+Privacy-First+%C2%B7+Self-Hosted" />
 
 <p>
   <a href="https://kleinpanic.com"><img src="https://img.shields.io/badge/web-kleinpanic.com-EA24F7?style=flat-square&logo=firefox&logoColor=white" /></a>
@@ -70,6 +70,37 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+## Homelab
+
+Everything I run, I run myself. One rack server behind a hardened edge, plus an AI box and a few Pis.
+
+```
+                 ┌───────────────────────────────┐        
+ internet ─────> │  edge VPS  ·  Debian 13       │        
+                 │  HAProxy  ·  CrowdSec  ·  TLS │        
+                 └───────────────┬───────────────┘        
+                                 │  WireGuard             
+                 ┌───────────────┴───────────────┐        
+                 │  PowerEdge R630  ·  Arch      │        
+                 │  Gitea · Jellyfin · Minecraft │        
+                 │  notes wiki · Netdata         │        
+                 └───────┬───────────────┬───────┘        
+                         │               │                
+        ┌────────────────┴───┐   ┌───────┴───────────────┐
+        │  DGX Spark         │   │  Raspberry Pi 5 / 4   │
+        │  local LLMs · RAG  │   │  alarm-pi · Ai-Pi-Cam │
+        └────────────────────┘   └───────────────────────┘
+        power: 2× CyberPower UPS on NUT → ups-orchestrator
+```
+
+<p align="center">
+  <a href="https://kleinpanic.com"><img src="https://img.shields.io/badge/web-kleinpanic.com-EA24F7?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  &nbsp;
+  <a href="https://git.kleinpanic.com"><img src="https://img.shields.io/badge/git-git.kleinpanic.com-609926?style=for-the-badge&logo=gitea&logoColor=white" /></a>
+</p>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 ## [kleinpanic.com](https://kleinpanic.com)
 
 The site is `w3m`, `lynx`, and `curl` compliant.
@@ -84,11 +115,11 @@ curl https://kleinpanic.com/ip     # check your public IP
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,py,bash,ts,js,java,rust,arduino&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,py,bash,ts,js,swift,java,rust,arduino&perline=9&theme=dark" />
   <br/>
   <img src="https://skillicons.dev/icons?i=linux,debian,arch,neovim,git,docker,nginx,githubactions,raspberrypi&perline=9&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,github,cmake&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=sqlite,mongodb,fastapi,flask,tailwind,astro,github,cmake&perline=8&theme=dark" />
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -99,12 +130,26 @@ curl https://kleinpanic.com/ip     # check your public IP
 | --- | --- | --- | --- |
 | [fblogin](https://github.com/kleinpanic/fblogin) | fblogin is a lightweight, framebuffer-based login manager for Debian. It replaces tty1 with… | C | 2 |
 | [toralizer](https://github.com/kleinpanic/toralizer) | Toralizer is a small, LD_PRELOAD-based tool that intercepts a program’s outgoing network… | C | 1 |
+| [obd-dashboard](https://github.com/kleinpanic/obd-dashboard) | Real-time web dashboard for OBD-II vehicle data | Python | 3 |
+| [memory-spark](https://github.com/kleinpanic/memory-spark) | 15-stage RAG pipeline with dynamic reranker gating, RRF fusion, and asymmetric embeddings.… | TypeScript | 1 |
+| [datahall](https://github.com/kleinpanic/datahall) | An interactive educational museum of database internals — storage engines, concurrency… | TypeScript | 0 |
+| [xcode-mcp-suite](https://github.com/kleinpanic/xcode-mcp-suite) | SDK, CLI, and MCP proxy for Xcode's agentic coding bridge (xcrun mcpbridge) — Xcode 26.3+ | TypeScript | 1 |
 | [GSD-OC](https://github.com/kleinpanic/GSD-OC) | GSD lifecycle orchestration as a native OpenClaw plugin — enforced… | TypeScript | 1 |
 | [lumos](https://github.com/kleinpanic/lumos) | Lumos—cross-platform CLI for backlight brightness control. Supports internal panels via… | C | 1 |
-| [memory-spark](https://github.com/kleinpanic/memory-spark) | 15-stage RAG pipeline with dynamic reranker gating, RRF fusion, and asymmetric embeddings.… | TypeScript | 1 |
-| [ghost-pipeline](https://github.com/kleinpanic/ghost-pipeline) | iMessage drafting agent — drafts replies in Klein's voice, sends only after an owner approval | JavaScript | 0 |
 
 Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpanic?tab=repositories) · retired work: [Archived](https://github.com/kleinpanic/Archived)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## Hardware & Firmware
+
+| Repo | About | Lang | ★ |
+| --- | --- | --- | --- |
+| [NMMiner-ESP32-Series](https://github.com/kleinpanic/NMMiner-ESP32-Series) | PanicMiner: touchscreen firmware for the ESP32 Cheap Yellow Display miner, plus recovery tools | C | 0 |
+| [Monoprice-MP10-V72-Y-Boundary-Firmware-Patch](https://github.com/kleinpanic/Monoprice-MP10-V72-Y-Boundary-Firmware-Patch) | Patched v72 firmware that keeps the MP10's bed from slamming past its Y limit in calibration | C | 1 |
+| [Ai-Pi-Cam](https://github.com/kleinpanic/Ai-Pi-Cam) | Pi 4 + camera as an offline AI camera: TFLite detection, live MJPEG stream, no cloud | Python | 0 |
+| [alarm-pi](https://github.com/kleinpanic/alarm-pi) | Headless Raspberry Pi alarm clock with a CLI and a Tailwind LAN web UI (live dismiss/snooze… | Python | 0 |
+| [ups-orchestrator](https://github.com/kleinpanic/ups-orchestrator) | NUT-driven UPS power-event monitor with beautiful per-UPS Discord embeds (homelab, dual… | Python | 0 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -112,11 +157,11 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 | Repo | About | Last push |
 | --- | --- | --- |
+| [obd-dashboard](https://github.com/kleinpanic/obd-dashboard) | Real-time web dashboard for OBD-II vehicle data | 2026-11-30 |
+| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-11-30 |
 | [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-11-30 |
-| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-11-29 |
 | [datahall](https://github.com/kleinpanic/datahall) | An interactive educational museum of database internals — storage engines, concurrency… | 2026-11-27 |
-| [NMMiner-ESP32-Series](https://github.com/kleinpanic/NMMiner-ESP32-Series) | PanicMiner firmware fork for ESP32 CYD: touchscreen mining UI, verified recovery tools… | 2026-11-26 |
-| [memory-spark](https://github.com/kleinpanic/memory-spark) | 15-stage RAG pipeline with dynamic reranker gating, RRF fusion, and asymmetric… | 2026-11-26 |
+| [NMMiner-ESP32-Series](https://github.com/kleinpanic/NMMiner-ESP32-Series) | PanicMiner: touchscreen firmware for the ESP32 Cheap Yellow Display miner, plus… | 2026-11-26 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -135,8 +180,8 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 
 | Model | Downloads | Likes |
 | --- | --- | --- |
-| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 7 | 1 |
-| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 20 | 1 |
+| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 9 | 1 |
+| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 21 | 1 |
 | [canvas-calendar-agent-v7-dpo](https://huggingface.co/kleinpanic93/canvas-calendar-agent-v7-dpo) | 13 | 0 |
 | [canvas-calendar-agent-v7-dpo-gguf](https://huggingface.co/kleinpanic93/canvas-calendar-agent-v7-dpo-gguf) | 0 | 0 |
 
@@ -144,19 +189,46 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 
 | Dataset | Downloads |
 | --- | --- |
-| [canvas-calendar-preferences-v7](https://huggingface.co/datasets/kleinpanic93/canvas-calendar-preferences-v7) | 12 |
+| [canvas-calendar-preferences-v7](https://huggingface.co/datasets/kleinpanic93/canvas-calendar-preferences-v7) | 11 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## Currently
 
-- Memory-spark 15-stage RAG pipeline on DGX Spark
-- GSD-OC lifecycle orchestration
-- Kleinpanic profile README generator (this repo)
+- PanicMiner: custom touchscreen firmware for an ESP32 CYD miner
+- datahall: an interactive museum of database internals
+- fdm-material-atlas: a 3D-printing material selector and reference
+- memory-spark: 15-stage RAG pipeline on the DGX Spark
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## Things I've built that I actually use
+
+<details>
+<summary><kbd>obdc</kbd> — car computer for any OBD-II vehicle (CLI + live web dashboard)</summary>
+<br/>
+
+```bash
+$ obdc server start     # mobile-first dashboard on :9000, 4 Hz WebSocket push
+$ obdc get RPM          # read a single sensor
+$ obdc dtc              # diagnostic trouble codes
+$ obdc db export --csv  # every logged drive, fully offline
+```
+
+</details>
+
+<details>
+<summary><kbd>alarm</kbd> — headless Raspberry Pi alarm clock you can snooze from your phone</summary>
+<br/>
+
+```bash
+$ alarm add --label "Gym" --time 06:30 --days mon,wed,fri --irritable
+$ alarm next
+$ alarm snooze --minutes 10   # or tap snooze on the LAN web UI
+$ alarm skip 1 tomorrow
+```
+
+</details>
 
 <details>
 <summary><kbd>toralizer</kbd> — transparent Tor proxy for any program</summary>
@@ -239,19 +311,18 @@ $ bx server start   # run as a backup receive daemon
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-## Self-Hosted
-
-Everything I run, I run myself. Public endpoints:
+## Contributions
 
 <p align="center">
-  <a href="https://kleinpanic.com"><img src="https://img.shields.io/badge/web-kleinpanic.com-EA24F7?style=for-the-badge&logo=firefox&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://git.kleinpanic.com"><img src="https://img.shields.io/badge/git-git.kleinpanic.com-609926?style=for-the-badge&logo=gitea&logoColor=white" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kleinpanic/kleinpanic/output/snake-dark.svg" />
+    <img alt="kleinpanic contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/kleinpanic/kleinpanic/output/snake.svg" />
+  </picture>
 </p>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<p align="center"><sub>Last refreshed 2026-11-30 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
+<p align="center"><sub>Last refreshed 2026-12-01 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=EA24F7&height=80&section=footer" />
