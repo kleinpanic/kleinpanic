@@ -157,11 +157,11 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 | Repo | About | Last push |
 | --- | --- | --- |
-| [datahall](https://github.com/kleinpanic/datahall) | An interactive educational museum of database internals — storage engines, concurrency… | 2026-12-07 |
-| [pplx-research](https://github.com/kleinpanic/pplx-research) | Monolithic research CLI powered by Perplexity Sonar API with auto-classification, gap… | 2026-12-06 |
-| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-06 |
-| [oc-config-gate](https://github.com/kleinpanic/oc-config-gate) | OpenClaw config approval gate with native Discord buttons, validation, blessing, audit… | 2026-12-04 |
-| [obd-dashboard](https://github.com/kleinpanic/obd-dashboard) | Real-time web dashboard for OBD-II vehicle data | 2026-11-30 |
+| [battery-watcher](https://github.com/kleinpanic/battery-watcher) | Lightweight C daemon for battery threshold notifications | 2026-12-14 |
+| [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-12-14 |
+| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-13 |
+| [xcode-mcp-suite](https://github.com/kleinpanic/xcode-mcp-suite) | SDK, CLI, and MCP proxy for Xcode's agentic coding bridge (xcrun mcpbridge) — Xcode 26.3+ | 2026-12-12 |
+| [shut-the-box-optimal-strategy](https://github.com/kleinpanic/shut-the-box-optimal-strategy) | Statistically optimal Shut the Box play assistant with dynamic programming engine | 2026-12-11 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -180,16 +180,10 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 
 | Model | Downloads | Likes |
 | --- | --- | --- |
-| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 11 | 1 |
-| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 105 | 1 |
-| [canvas-calendar-agent-v7-dpo](https://huggingface.co/kleinpanic93/canvas-calendar-agent-v7-dpo) | 21 | 0 |
-| [canvas-calendar-agent-v7-dpo-gguf](https://huggingface.co/kleinpanic93/canvas-calendar-agent-v7-dpo-gguf) | 0 | 0 |
-
-**Datasets**
-
-| Dataset | Downloads |
-| --- | --- |
-| [canvas-calendar-preferences-v7](https://huggingface.co/datasets/kleinpanic93/canvas-calendar-preferences-v7) | 22 |
+| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 10 | 1 |
+| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 104 | 1 |
+| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 59 | 0 |
+| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 9 | 0 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -322,7 +316,7 @@ $ bx server start   # run as a backup receive daemon
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<p align="center"><sub>Last refreshed 2026-12-07 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
+<p align="center"><sub>Last refreshed 2026-12-14 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=EA24F7&height=80&section=footer" />
