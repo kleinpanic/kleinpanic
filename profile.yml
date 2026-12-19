@@ -33,6 +33,7 @@ github:
     NMMiner-ESP32-Series: "PanicMiner: touchscreen firmware for the ESP32 Cheap Yellow Display miner, plus recovery tools"
     Monoprice-MP10-V72-Y-Boundary-Firmware-Patch: "Patched v72 firmware that keeps the MP10's bed from slamming past its Y limit in calibration"
     Ai-Pi-Cam: "Pi 4 + camera as an offline AI camera: TFLite detection, live MJPEG stream, no cloud"
+    lumos: "Linux CLI for backlight brightness: sysfs laptop panels, experimental external monitors"
 
   # "Recently Active" table settings.
   recent_count: 5
@@ -95,25 +96,26 @@ highlights:
     description: transparent Tor proxy for any program
     lang: bash
     code: |
-      $ toralizer curl https://ifconfig.me
-      # → routes curl through Tor via LD_PRELOAD SOCKS5 hook
+      $ toralize curl https://check.torproject.org/api/ip
+      # → routes curl's TCP connects through Tor's SOCKS5 port via LD_PRELOAD
       # → no app config needed, works on anything dynamically linked
 
-      $ toralizer wget https://example.com/file.tar.gz
+      $ toralize wget https://example.com/somefile.zip
   - name: lumos
-    description: unified brightness control (laptop + external monitors)
+    description: Linux backlight control (laptop panel, external monitors experimental)
     lang: bash
     code: |
-      $ lumos 70          # set laptop backlight to 70% via sysfs
-      $ lumos --ddc 50    # set external monitor via DDC/CI protocol
-      $ lumos             # show current brightness levels
+      $ lumos -s 70             # set laptop backlight to 70% via sysfs
+      $ lumos -a down -n        # step down, no popup (for keybindings)
+      $ lumos -r                # show current brightness
+      $ lumos -x HDMI-1 -s 70   # external monitor (experimental)
   - name: quicknotes
     description: terminal sticky notes with VimWiki integration
     lang: bash
     code: |
-      $ quicknotes add "fix the lumos DDC edge case"
+      $ quicknotes add "fix the lumos external-monitor edge case"
       $ quicknotes ls
-        [0] fix the lumos DDC edge case
+        [0] fix the lumos external-monitor edge case
         [1] read more about libsodium streams
 
       $ quicknotes nb     # opens a VimWiki scratchpad in Neovim
@@ -121,9 +123,10 @@ highlights:
     description: offline LICENSE generator
     lang: bash
     code: |
-      $ osla MIT          # writes LICENSE with current year + git author
-      $ osla --list       # show available license templates
-      $ osla GPL-3.0
+      $ osla mit                # write ./LICENSE from the MIT template
+      $ osla --list             # list licenses and their aliases
+      $ osla -D gpl-3.0         # short description of a license
+      $ osla apache --stdout    # print Apache-2.0 instead of writing it
   - name: bx
     description: encrypted, resumable backups over SSH
     lang: bash
