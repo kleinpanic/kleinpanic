@@ -34,7 +34,7 @@
 
 <pre>
 ┌─ kleinpanic ─────────────────────────────────────────┐
-│  65 repos  ·  11 followers  ·  25★  ·  2 forks       │
+│  67 repos  ·  11 followers  ·  25★  ·  2 forks       │
 └──────────────────────────────────────────────────────┘
 </pre>
 </div>
@@ -135,7 +135,7 @@ curl https://kleinpanic.com/ip     # check your public IP
 | [datahall](https://github.com/kleinpanic/datahall) | An interactive educational museum of database internals — storage engines, concurrency… | TypeScript | 0 |
 | [xcode-mcp-suite](https://github.com/kleinpanic/xcode-mcp-suite) | SDK, CLI, and MCP proxy for Xcode's agentic coding bridge (xcrun mcpbridge) — Xcode 26.3+ | TypeScript | 1 |
 | [GSD-OC](https://github.com/kleinpanic/GSD-OC) | GSD lifecycle orchestration as a native OpenClaw plugin — enforced… | TypeScript | 1 |
-| [lumos](https://github.com/kleinpanic/lumos) | Lumos—cross-platform CLI for backlight brightness control. Supports internal panels via… | C | 1 |
+| [lumos](https://github.com/kleinpanic/lumos) | Linux CLI for backlight brightness: sysfs laptop panels, experimental external monitors | C | 1 |
 
 Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpanic?tab=repositories) · retired work: [Archived](https://github.com/kleinpanic/Archived)
 
@@ -157,18 +157,18 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 | Repo | About | Last push |
 | --- | --- | --- |
-| [battery-watcher](https://github.com/kleinpanic/battery-watcher) | Lightweight C daemon for battery threshold notifications | 2026-12-14 |
-| [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-12-14 |
-| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-13 |
-| [xcode-mcp-suite](https://github.com/kleinpanic/xcode-mcp-suite) | SDK, CLI, and MCP proxy for Xcode's agentic coding bridge (xcrun mcpbridge) — Xcode 26.3+ | 2026-12-12 |
-| [shut-the-box-optimal-strategy](https://github.com/kleinpanic/shut-the-box-optimal-strategy) | Statistically optimal Shut the Box play assistant with dynamic programming engine | 2026-12-11 |
+| [chess](https://github.com/kleinpanic/chess) | TUI python chess game | 2026-12-19 |
+| [lumos](https://github.com/kleinpanic/lumos) | Linux CLI for backlight brightness: sysfs laptop panels, experimental external monitors | 2026-12-19 |
+| [toralizer](https://github.com/kleinpanic/toralizer) | Toralizer is a small, LD_PRELOAD-based tool that intercepts a program’s outgoing… | 2026-12-19 |
+| [QuantumStriker](https://github.com/kleinpanic/QuantumStriker) | QuantumStriker is a high-performance 2D space shooter written in C using SDL2. Pilot… | 2026-12-19 |
+| [OSLA](https://github.com/kleinpanic/OSLA) | OSLA — a lightweight CLI tool to generate LICENSE files from an offline database of… | 2026-12-19 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## Languages
 
-**Python** 22 · **C** 15 · **TypeScript** 9 · **Shell** 8 · **JavaScript** 4 · **HTML** 1  
-<sub>59 owned repos with a detected primary language</sub>
+**Python** 23 · **C** 15 · **TypeScript** 9 · **Shell** 8 · **JavaScript** 4 · **HTML** 2  
+<sub>61 owned repos with a detected primary language</sub>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -181,9 +181,10 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 | Model | Downloads | Likes |
 | --- | --- | --- |
 | [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 10 | 1 |
-| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 104 | 1 |
-| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 59 | 0 |
-| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 9 | 0 |
+| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 100 | 1 |
+| [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-Uncensored-NVFP4) | 136 | 0 |
+| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 88 | 0 |
+| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 18 | 0 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -229,23 +230,24 @@ $ alarm skip 1 tomorrow
 <br/>
 
 ```bash
-$ toralizer curl https://ifconfig.me
-# → routes curl through Tor via LD_PRELOAD SOCKS5 hook
+$ toralize curl https://check.torproject.org/api/ip
+# → routes curl's TCP connects through Tor's SOCKS5 port via LD_PRELOAD
 # → no app config needed, works on anything dynamically linked
 
-$ toralizer wget https://example.com/file.tar.gz
+$ toralize wget https://example.com/somefile.zip
 ```
 
 </details>
 
 <details>
-<summary><kbd>lumos</kbd> — unified brightness control (laptop + external monitors)</summary>
+<summary><kbd>lumos</kbd> — Linux backlight control (laptop panel, external monitors experimental)</summary>
 <br/>
 
 ```bash
-$ lumos 70          # set laptop backlight to 70% via sysfs
-$ lumos --ddc 50    # set external monitor via DDC/CI protocol
-$ lumos             # show current brightness levels
+$ lumos -s 70             # set laptop backlight to 70% via sysfs
+$ lumos -a down -n        # step down, no popup (for keybindings)
+$ lumos -r                # show current brightness
+$ lumos -x HDMI-1 -s 70   # external monitor (experimental)
 ```
 
 </details>
@@ -255,9 +257,9 @@ $ lumos             # show current brightness levels
 <br/>
 
 ```bash
-$ quicknotes add "fix the lumos DDC edge case"
+$ quicknotes add "fix the lumos external-monitor edge case"
 $ quicknotes ls
-  [0] fix the lumos DDC edge case
+  [0] fix the lumos external-monitor edge case
   [1] read more about libsodium streams
 
 $ quicknotes nb     # opens a VimWiki scratchpad in Neovim
@@ -270,9 +272,10 @@ $ quicknotes nb     # opens a VimWiki scratchpad in Neovim
 <br/>
 
 ```bash
-$ osla MIT          # writes LICENSE with current year + git author
-$ osla --list       # show available license templates
-$ osla GPL-3.0
+$ osla mit                # write ./LICENSE from the MIT template
+$ osla --list             # list licenses and their aliases
+$ osla -D gpl-3.0         # short description of a license
+$ osla apache --stdout    # print Apache-2.0 instead of writing it
 ```
 
 </details>
@@ -316,7 +319,7 @@ $ bx server start   # run as a backup receive daemon
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<p align="center"><sub>Last refreshed 2026-12-14 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
+<p align="center"><sub>Last refreshed 2026-12-19 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=EA24F7&height=80&section=footer" />
