@@ -34,7 +34,7 @@
 
 <pre>
 ┌─ kleinpanic ─────────────────────────────────────────┐
-│  67 repos  ·  11 followers  ·  25★  ·  2 forks       │
+│  67 repos  ·  12 followers  ·  26★  ·  2 forks       │
 └──────────────────────────────────────────────────────┘
 </pre>
 </div>
@@ -157,11 +157,11 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 | Repo | About | Last push |
 | --- | --- | --- |
-| [chess](https://github.com/kleinpanic/chess) | TUI python chess game | 2026-12-19 |
-| [lumos](https://github.com/kleinpanic/lumos) | Linux CLI for backlight brightness: sysfs laptop panels, experimental external monitors | 2026-12-19 |
-| [toralizer](https://github.com/kleinpanic/toralizer) | Toralizer is a small, LD_PRELOAD-based tool that intercepts a program’s outgoing… | 2026-12-19 |
-| [QuantumStriker](https://github.com/kleinpanic/QuantumStriker) | QuantumStriker is a high-performance 2D space shooter written in C using SDL2. Pilot… | 2026-12-19 |
-| [OSLA](https://github.com/kleinpanic/OSLA) | OSLA — a lightweight CLI tool to generate LICENSE files from an offline database of… | 2026-12-19 |
+| [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-12-21 |
+| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-20 |
+| [GSD-OC](https://github.com/kleinpanic/GSD-OC) | GSD lifecycle orchestration as a native OpenClaw plugin — enforced… | 2026-12-20 |
+| [ghost-pipeline](https://github.com/kleinpanic/ghost-pipeline) | iMessage drafting agent — drafts replies in Klein's voice, sends only after an owner… | 2026-12-19 |
+| [alarm-pi](https://github.com/kleinpanic/alarm-pi) | Headless Raspberry Pi alarm clock with a CLI and a Tailwind LAN web UI (live… | 2026-12-19 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -180,11 +180,11 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 
 | Model | Downloads | Likes |
 | --- | --- | --- |
-| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 10 | 1 |
-| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 100 | 1 |
-| [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-Uncensored-NVFP4) | 136 | 0 |
-| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 88 | 0 |
-| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 18 | 0 |
+| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 42 | 1 |
+| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 101 | 1 |
+| [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-Uncensored-NVFP4) | 205 | 0 |
+| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 144 | 0 |
+| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 28 | 0 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -319,7 +319,7 @@ $ bx server start   # run as a backup receive daemon
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<p align="center"><sub>Last refreshed 2026-12-19 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
+<p align="center"><sub>Last refreshed 2026-12-21 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=EA24F7&height=80&section=footer" />
