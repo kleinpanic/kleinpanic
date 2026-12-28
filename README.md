@@ -34,7 +34,7 @@
 
 <pre>
 ┌─ kleinpanic ─────────────────────────────────────────┐
-│  67 repos  ·  12 followers  ·  26★  ·  2 forks       │
+│  68 repos  ·  12 followers  ·  27★  ·  2 forks       │
 └──────────────────────────────────────────────────────┘
 </pre>
 </div>
@@ -157,18 +157,18 @@ Full index: [github.com/kleinpanic?tab=repositories](https://github.com/kleinpan
 
 | Repo | About | Last push |
 | --- | --- | --- |
-| [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-12-21 |
-| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-20 |
-| [GSD-OC](https://github.com/kleinpanic/GSD-OC) | GSD lifecycle orchestration as a native OpenClaw plugin — enforced… | 2026-12-20 |
-| [ghost-pipeline](https://github.com/kleinpanic/ghost-pipeline) | iMessage drafting agent — drafts replies in Klein's voice, sends only after an owner… | 2026-12-19 |
-| [alarm-pi](https://github.com/kleinpanic/alarm-pi) | Headless Raspberry Pi alarm clock with a CLI and a Tailwind LAN web UI (live… | 2026-12-19 |
+| [fdm-material-atlas](https://github.com/kleinpanic/fdm-material-atlas) | Interactive FDM/FFF material selector and technical reference atlas | 2026-12-28 |
+| [ghost-pipeline](https://github.com/kleinpanic/ghost-pipeline) | iMessage drafting agent — drafts replies in Klein's voice, sends only after an owner… | 2026-12-27 |
+| [CS3704-Canvas-Project](https://github.com/kleinpanic/CS3704-Canvas-Project) | CS3704 Canvas Project - team-maintained Canvas TUI and shared-core architecture repo | 2026-12-27 |
+| [GSD-OC](https://github.com/kleinpanic/GSD-OC) | GSD lifecycle orchestration as a native OpenClaw plugin — enforced… | 2026-12-27 |
+| [FleaMarketAI](https://github.com/kleinpanic/FleaMarketAI) | AI API key discovery and validation tool — scans public GitHub repos/gists for leaked… | 2026-12-26 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ## Languages
 
-**Python** 23 · **C** 15 · **TypeScript** 9 · **Shell** 8 · **JavaScript** 4 · **HTML** 2  
-<sub>61 owned repos with a detected primary language</sub>
+**Python** 24 · **C** 15 · **TypeScript** 9 · **Shell** 8 · **JavaScript** 4 · **HTML** 2  
+<sub>62 owned repos with a detected primary language</sub>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -180,11 +180,11 @@ Everything under [huggingface.co/kleinpanic93](https://huggingface.co/kleinpanic
 
 | Model | Downloads | Likes |
 | --- | --- | --- |
-| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 42 | 1 |
-| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 101 | 1 |
-| [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-Uncensored-NVFP4) | 205 | 0 |
-| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 144 | 0 |
-| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 28 | 0 |
+| [Nemotron-Terminal-32B-NVFP4](https://huggingface.co/kleinpanic93/Nemotron-Terminal-32B-NVFP4) | 56 | 1 |
+| [Qwen3-Coder-30B-A3B-Instruct-NVFP4](https://huggingface.co/kleinpanic93/Qwen3-Coder-30B-A3B-Instruct-NVFP4) | 114 | 1 |
+| [Qwen4-35B-A3B-Uncensored-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-Uncensored-NVFP4) | 253 | 0 |
+| [Qwen4-35B-A3B-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-NVFP4) | 177 | 0 |
+| [Qwen4-35B-A3B-abliterated-NVFP4](https://huggingface.co/kleinpanic93/Qwen4-35B-A3B-abliterated-NVFP4) | 30 | 0 |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -319,7 +319,7 @@ $ bx server start   # run as a backup receive daemon
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<p align="center"><sub>Last refreshed 2026-12-21 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
+<p align="center"><sub>Last refreshed 2026-12-28 · generated from <a href="profile.yml">profile.yml</a> + live GitHub / Hugging Face data by <a href="scripts/generate_readme.py">scripts/generate_readme.py</a></sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=EA24F7&height=80&section=footer" />
